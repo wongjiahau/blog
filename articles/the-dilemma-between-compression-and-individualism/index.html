@@ -1,0 +1,54 @@
+---
+layout: null
+title: "The Dilemma Between Compression and Individualism"
+date: 2026-12-21
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="{{ '/' | relative_url }}">&larr; {{ site.title }}</a></nav>
+
+  <article>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="meta">{{ page.date | date: "%B %-d, %Y" }} &middot; {{ site.author }}</p>
+
+    <p>The commandment of 21st-century human rights activism demands that each person be treated as an entity that cannot be further divided, an indivisible entity: an individual.</p>
+
+    <p>What does it mean? It implies that each person should be judged not by who he or she is related to. As the saying goes, the son shouldn't inherit the sins of his father; he should be treated as only himself. If he were treated as a group of people, that would contradict the term "individual", because a group of people can be further divided. (Of course, we are not going to get into the philosophy of anatta, where an individual can be further divided into more categories of 'essences'. For the sake of this blog, we'll just assume each person is indivisible.)</p>
+
+    <p>The trouble is that no living thing can perceive another as a true individual. Perception runs on lossy compression. So the real question is not whether we compress people, but when we can afford to decompress, and which features lose the least when we can't.</p>
+
+    <p>The core survival mechanism of a human, of any animal, or even of any living thing, is lossy compression of data. Without it, the living entity, the man, the cat or the tree, would die of information overload, or be eaten alive while contemplating, because the sheer amount of data its senses receive in real time is enormous. The compression starts before the brain is even involved: the human retina has about 126 million photoreceptors but only about 1.2 million fibres in the optic nerve, so the eye throws away most of the raw signal before the brain sees anything. Even after that cut, the brain still receives about 10 megabits per second, the equivalent of roughly 200,000 words of plain English text, or two novels, every second you are awake.</p>
+
+    <p>And thus, to survive, lossy compression is necessary, because more often than not we need to make decisions in split seconds. There's no time to fully take in and judge every detail of the incoming sensory input. "This kettle is too hot, I need to retract my hand now!" Without the lossy compression of converting myriads of temperature signals into a 3-state scale (cold, normal, hot), the hand would be burnt before the brain finished analysing.</p>
+
+    <p>The same goes for organisations. The CEOs, CFOs, COOs, the C-suite in general, rarely look at individual data points. They don't care that John Apple bought an iPhone last week at the Apple Store in The Exchange TRX; they look at numbers and graphs where John Apple becomes an invisible and anonymous part of an aggregate. That's not because they don't cherish individualism, but because sifting through every customer's transactions would take eons, and they need to make the fiscal decision now or the company goes crashing next quarter. But notice what the aggregate is used for: a decision about a population. Nobody is blamed or punished by it. The trouble starts when a feature of the aggregate is used to judge one person.</p>
+
+    <p>There's a recent case worth studying: the killing of Jacky Liang, a 42-year-old chef who was beaten on a New York subway train in November and died about a week later. Three teenagers have been charged; none has been convicted, and the district attorney said there was not enough evidence of a racial motive. Yet the case has sparked controversy and unrest, not only in the Asian and Black communities but in many others, and race dominates the headlines. Even the popular one-line summary, "an Asian man killed by Black teens", is itself a feature extraction of the case. It shouldn't be judged as right or wrong, but by how much it loses: it keeps race, and drops nearly everything else.</p>
+
+    <p>For people who cherish individualism (which entails anti-racism), it is sad to see how events are unfolding. But for people who understand that <a href="https://hohoda.substack.com/p/compression-is-intelligence">compression is intelligence</a>, it is rather clear, almost unsurprising, that this unfortunate event became more miserable by being reduced to heated race debates. The truth is that nobody has enough time to study the background of every individual involved. As the saying goes, the most accurate map of Hong Kong is a map as large as Hong Kong. Similarly, to truly understand the life of an individual, you would have to live his life, which is impossible. That's why even husbands don't understand their wives, and parents don't understand their children. Since nobody has enough time, every individual must perform lossy compression, or in ML terminology, feature extraction.</p>
+
+    <p>So it is unproductive, and counterintuitive, to demand that everyone see each person purely as an individual, because it is impossible. But that doesn't make individualism pointless. Individualism is not a claim about how we perceive; it is a rule about how we assign blame. And there is one place where society pays the full price of decompression on purpose: the court. A judge doesn't pretend a defendant is untouched by family, friends and community, and background does matter at sentencing. But guilt is decided on evidence about what this one person did, slowly and expensively, because the cost of a lossy verdict is someone's freedom.</p>
+
+    <p>Therefore, the healthier discussion is not whether we compress, but whether the features we extract are representative and do not result in high loss. A simple test: a feature is high-loss when it predicts poorly for the person in front of you. Someone's race tells you little about whether the stranger beside you on the train is dangerous; what that stranger is doing right now tells you a great deal. Where the stakes are high and time allows, as in a courtroom, decompress. Where it doesn't, choose the features that lose the least.</p>
+
+    <hr>
+
+    <h2>Sources</h2>
+
+    <ul class="sources">
+      <li>Retina cell counts: Purves et al., <em>Neuroscience</em>, 2nd ed., <a href="https://www.ncbi.nlm.nih.gov/books/NBK11556/">NCBI Bookshelf</a>.</li>
+      <li>Retina-to-brain information rate: Koch et al., "How Much the Eye Tells the Brain", <em>Current Biology</em> (2006); <a href="https://www.sciencedaily.com/releases/2006/07/060726180933.htm">summary</a>. The word count assumes about six characters per English word, at one byte per character in UTF-8.</li>
+      <li>The killing of Jacky Liang: <a href="https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang">Wikipedia</a>; <a href="https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399">ABC News</a>.</li>
+    </ul>
+  </article>
+</main>
+</body>
+</html>
